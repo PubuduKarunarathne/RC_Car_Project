@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center_horizontal"
+    android:background="@color/cardview_dark_background">
+
+    <!-- Bluetooth Controls -->
+    <Button
+        android:id="@+id/bluetoothButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bluetooth Connections"
+        android:backgroundTint="#2ebbf4"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Disconnected"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Navigation Controls (Arrow Buttons) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="center">
+
+        <Space
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"/>
+
+        <ImageButton
+            android:id="@+id/upButton"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:src="@drawable/u"
+            android:scaleType="fitCenter"
+            android:background="@drawable/circular_background"
+            android:contentDescription="Navigate up" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/leftButton"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                android:src="@drawable/l"
+                android:scaleType="fitCenter"
+                android:background="@drawable/circular_background"
+                android:contentDescription="Navigate left" />
+
+            <Space
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"/>
+
+            <ImageButton
+                android:id="@+id/rightButton"
+                android:layout_width="100dp"
+                android:layout_height="100dp"
+                android:layout_gravity="center"
+                android:src="@drawable/r"
+                android:scaleType="fitCenter"
+                android:background="@drawable/circular_background"
+                android:contentDescription="Navigate right" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/downButton"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:src="@drawable/d"
+            android:scaleType="fitCenter"
+            android:background="@drawable/circular_background"
+            android:contentDescription="Navigate down" />
+    </LinearLayout>
+
+    <Space
+        android:layout_width="wrap_content"
+        android:layout_height="60dp"/>
+
+    <!-- Speed Controls -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select the speed level"
+        android:textSize="20sp"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp"/>
+
+    <Space
+        android:layout_width="wrap_content"
+        android:layout_height="15dp"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button
+            android:id="@+id/lowButton"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:text="1"
+            android:textSize="60px"
+            android:backgroundTint="#2ebbf4"
+            android:layout_marginEnd="8dp"/>
+        <Button
+            android:id="@+id/mediumButton"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:text="2"
+            android:textSize="60px"
+            android:backgroundTint="#20a6db"
+            android:layout_marginEnd="8dp"/>
+        <Button
+            android:id="@+id/highButton"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:text="3"
+            android:textSize="60px"
+            android:backgroundTint="#20a6db"
+            android:layout_marginEnd="8dp"/>
+        <Button
+            android:id="@+id/fullButton"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:text="4"
+            android:textSize="60px"
+            android:backgroundTint="#20a6db"
+            android:layout_marginEnd="8dp"/>
+    </LinearLayout>
+
+</LinearLayout>
